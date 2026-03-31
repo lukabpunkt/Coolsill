@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Datenschutzerklärung | COOLSILL</title>
+<meta name="robots" content="noindex,follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;600;700;800&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-deep: #0a0a0b;
+    --bg-card: #161618;
+    --bg-elevated: #1c1c1f;
+    --border: rgba(255,255,255,0.07);
+    --border-bright: rgba(255,255,255,0.15);
+    --accent: #3d7fff;
+    --accent-dim: rgba(61,127,255,0.12);
+    --text-primary: #e8ecf0;
+    --text-secondary: #8a95a0;
+    --text-muted: #555f6a;
+    --white: #ffffff;
+    --font-display: 'Barlow Condensed', sans-serif;
+    --font-body: 'Barlow', sans-serif;
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg-deep);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    min-height: 100vh;
+  }
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    opacity: 0.025;
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* NAVIGATION – angelehnt an Startseite / Impressum */
+  .legal-nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(10,10,11,0.92);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    height: 60px;
+    overflow: visible;
+  }
+  .legal-nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    overflow: visible;
+  }
+  .legal-nav-logo {
+    display: flex;
+    align-items: center;
+    line-height: 0;
+    text-decoration: none;
+    flex-shrink: 0;
+    min-width: 0;
+  }
+  .legal-nav-logo:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+  .legal-nav-logo img {
+    display: block;
+    width: auto;
+    height: auto;
+    max-height: 92px;
+    max-width: min(640px, 78vw);
+    object-fit: contain;
+    object-position: left center;
+    transition: opacity 0.2s ease, max-height 0.3s ease, max-width 0.3s ease;
+  }
+  .legal-nav-logo:hover img { opacity: 0.88; }
+  @media (min-width: 768px) {
+    .legal-nav-logo img {
+      max-height: 108px;
+      max-width: min(760px, 72vw);
+    }
+  }
+  .legal-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .legal-nav-links a {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    text-decoration: none;
+  }
+  .legal-nav-links a[aria-current="page"],
+  .legal-nav-links a:hover { color: var(--accent); }
+
+  main {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 100px 16px 64px;
+  }
+  @media (min-width: 768px) {
+    .legal-nav { height: 68px; }
+    .legal-nav-inner { padding: 0 24px; }
+    main { padding-top: 112px; }
+  }
+
+  .page-eyebrow {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(1.9rem, 4vw, 2.6rem);
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 28px;
+    letter-spacing: -0.01em;
+  }
+
+  .legal-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    padding: 10px 22px 24px;
+    margin-bottom: 32px;
+  }
+  .legal-field {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .legal-field:last-of-type { border-bottom: none; }
+  .legal-field-label {
+    font-family: var(--font-display);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .legal-field-value {
+    font-size: 15px;
+    color: var(--text-primary);
+    line-height: 1.7;
+  }
+
+  .legal-prose {
+    font-size: 15px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+  }
+  .legal-prose h2 {
+    font-family: var(--font-display);
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--white);
+    margin: 30px 0 14px;
+    letter-spacing: 0.02em;
+  }
+  .legal-prose h2:first-child { margin-top: 0; }
+  .legal-prose p { margin-bottom: 14px; }
+  .legal-prose ul { margin: 0 0 14px 1.2em; padding-left: 0; }
+  .legal-prose li { margin-bottom: 8px; }
+  .legal-prose a { color: var(--accent); text-decoration: none; }
+  .legal-prose a:hover { text-decoration: underline; }
+
+  .back-link {
+    display: inline-flex;
+    margin-top: 32px;
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    text-decoration: none;
+  }
+  .back-link:hover { color: #7ab0ff; }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+</style>
+</head>
+<body>
+
+<header class="legal-nav" aria-label="Hauptnavigation">
+  <div class="legal-nav-inner">
+    <a href="index.html#hero" class="legal-nav-logo" aria-label="COOLSILL – zur Startseite">
+      <img src="coolsill_logo.png" alt="COOLSILL" width="760" height="108" decoding="async">
+    </a>
+    <nav class="legal-nav-links" aria-label="Seiten">
+      <a href="index.html#hero">Startseite</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html" aria-current="page">Datenschutz</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <p class="page-eyebrow">Datenschutz</p>
+  <h1>Datenschutzerklärung</h1>
+
+  <section class="legal-card" aria-labelledby="verantwortlicher-heading">
+    <h2 id="verantwortlicher-heading" class="visually-hidden">Verantwortlicher</h2>
+    <div class="legal-field">
+      <div class="legal-field-label">Verantwortlicher im Sinne der DSGVO</div>
+      <div class="legal-field-value">
+        COOLSILL<br>
+        Freddy Bankner<br>
+        Dietrich-Bonhoeffer-Str. 4<br>
+        49835 Wietmarschen<br>
+        Deutschland
+      </div>
+    </div>
+    <div class="legal-field">
+      <div class="legal-field-label">Kontakt</div>
+      <div class="legal-field-value">
+        E-Mail:
+        <a href="mailto:info@bankner-metallverarbeitung.de" style="color:var(--accent);text-decoration:none;">
+          info@bankner-metallverarbeitung.de
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="legal-card" aria-labelledby="allgemein-heading">
+    <h2 id="allgemein-heading" class="visually-hidden">Allgemeine Hinweise</h2>
+    <div class="legal-prose">
+      <h2>1. Allgemeine Hinweise zur Datenverarbeitung</h2>
+      <p>Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. Personenbezogene Daten sind alle Daten, mit denen Sie persönlich identifiziert werden können, zum Beispiel Name, Anschrift, E‑Mail‑Adresse oder IP-Adresse.</p>
+      <p>Wir verarbeiten personenbezogene Daten nur, soweit dies zur Bereitstellung einer funktionsfähigen Website sowie unserer Inhalte und Leistungen erforderlich ist oder soweit Sie in die Verarbeitung eingewilligt haben oder eine sonstige gesetzliche Erlaubnis vorliegt.</p>
+    </div>
+  </section>
+
+  <section class="legal-card" aria-labelledby="serverlog-heading">
+    <h2 id="serverlog-heading" class="visually-hidden">Server-Logfiles</h2>
+    <div class="legal-prose">
+      <h2>2. Zugriffsdaten (Server-Logfiles)</h2>
+      <p>Beim Aufruf dieser Website werden durch den Browser auf Ihrem Endgerät automatisch Informationen an den Server unserer Website gesendet. Diese Informationen können insbesondere folgende Daten umfassen:</p>
+      <ul>
+        <li>IP-Adresse des anfragenden Endgeräts,</li>
+        <li>Datum und Uhrzeit des Zugriffs,</li>
+        <li>aufgerufene Datei bzw. Seite,</li>
+        <li>übertragene Datenmenge,</li>
+        <li>Browsertyp und Browserversion,</li>
+        <li>verwendetes Betriebssystem,</li>
+        <li>Referrer-URL (die zuvor besuchte Seite, sofern übermittelt).</li>
+      </ul>
+      <p>Die Verarbeitung dieser Daten erfolgt, um die Nutzung der Website zu ermöglichen, die Systemsicherheit und ‑stabilität dauerhaft zu gewährleisten und zur technischen Administration der Netzinfrastruktur.</p>
+    </div>
+  </section>
+
+  <section class="legal-card" aria-labelledby="kontakt-heading">
+    <h2 id="kontakt-heading" class="visually-hidden">Kontaktaufnahme</h2>
+    <div class="legal-prose">
+      <h2>3. Kontaktaufnahme per Telefon oder E‑Mail</h2>
+      <p>Wenn Sie uns per Telefon oder E‑Mail kontaktieren, werden die von Ihnen mitgeteilten Daten (z.&nbsp;B. Name, Kontaktdaten, Inhalt Ihrer Anfrage) verarbeitet, um Ihre Anfrage zu bearbeiten.</p>
+      <p>Die Daten werden gelöscht, sobald sie für die Erreichung des Zweckes ihrer Erhebung nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.</p>
+    </div>
+  </section>
+
+  <section class="legal-card" aria-labelledby="fonts-heading">
+    <h2 id="fonts-heading" class="visually-hidden">Schriftarten</h2>
+    <div class="legal-prose">
+      <h2>4. Verwendung von Schriftarten (Google Fonts)</h2>
+      <p>Auf dieser Website werden Schriftarten über den Dienst „Google Fonts“ eingebunden. Beim Aufruf der Seiten lädt Ihr Browser die benötigten Schriftarten von Servern des Anbieters, damit Texte und Schriftarten korrekt angezeigt werden.</p>
+      <p>Hierbei kann Ihre IP-Adresse technisch bedingt an Server des Anbieters übermittelt werden. Weitere personenbezogene Daten werden nach unserem Kenntnisstand nicht verarbeitet.</p>
+      <p>Weitere Informationen zu Google Fonts und den Datenschutzbestimmungen des Anbieters finden Sie in den jeweiligen Datenschutzhinweisen von Google.</p>
+    </div>
+  </section>
+
+  <section class="legal-card" aria-labelledby="rechte-heading">
+    <h2 id="rechte-heading" class="visually-hidden">Betroffenenrechte</h2>
+    <div class="legal-prose">
+      <h2>5. Ihre Rechte</h2>
+      <p>Werden personenbezogene Daten von Ihnen verarbeitet, sind Sie Betroffene/r im Sinne der DSGVO. Ihnen stehen insbesondere folgende Rechte zu (jeweils im Rahmen der gesetzlichen Voraussetzungen):</p>
+      <ul>
+        <li>Recht auf Auskunft über die Sie betreffenden gespeicherten Daten,</li>
+        <li>Recht auf Berichtigung unrichtiger Daten,</li>
+        <li>Recht auf Löschung,</li>
+        <li>Recht auf Einschränkung der Verarbeitung,</li>
+        <li>Recht auf Widerspruch gegen die Verarbeitung,</li>
+        <li>Recht auf Datenübertragbarkeit.</li>
+      </ul>
+      <p>Zur Ausübung Ihrer Rechte können Sie sich an die oben angegebenen Kontaktdaten wenden.</p>
+    </div>
+  </section>
+
+  <section class="legal-card" aria-labelledby="aufsicht-heading">
+    <h2 id="aufsicht-heading" class="visually-hidden">Aufsichtsbehörde</h2>
+    <div class="legal-prose">
+      <h2>6. Beschwerderecht bei einer Aufsichtsbehörde</h2>
+      <p>Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde über die Verarbeitung Ihrer personenbezogenen Daten zu beschweren. Zuständig ist in der Regel die Aufsichtsbehörde Ihres gewöhnlichen Aufenthaltsortes, Ihres Arbeitsplatzes oder des Orts des mutmaßlichen Verstoßes.</p>
+    </div>
+  </section>
+
+  <section class="legal-card" aria-labelledby="stand-heading">
+    <h2 id="stand-heading" class="visually-hidden">Stand</h2>
+    <div class="legal-prose">
+      <h2>7. Stand dieser Datenschutzerklärung</h2>
+      <p>Diese Datenschutzerklärung gibt den Stand der Informationslage für diese Website wieder, soweit er uns zum Zeitpunkt der Erstellung bekannt war. Sie wird bei Bedarf angepasst, um rechtliche Vorgaben oder Änderungen an der Website zu berücksichtigen.</p>
+    </div>
+  </section>
+
+  <a href="index.html#hero" class="back-link">← Zur Startseite</a>
+</main>
+
+</body>
+</html>
+
